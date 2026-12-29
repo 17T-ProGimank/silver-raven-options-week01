@@ -1,0 +1,29 @@
+{
+ "handle": "silver-raven-options",
+ "order": {
+  "symbol": "SPY270219C00850000",
+  "asset_class": "option",
+  "side": "buy",
+  "type": "limit",
+  "limit_price": "0.01",
+  "qty": "1",
+  "time_in_force": "gtc",
+  "position_effect": "open",
+  "client_order_id": "mf1:73l4wxdmtof4crcswfjpvgkngg2oyuikdamivazs",
+  "extended_hours": false
+ },
+ "receipt": {
+  "agent_id": "agt_gyfvarjoc3l5g23ifyg5rmezvy",
+  "body_hash": "72fadd126bcfa1468619d608be92862d0a993b0a7cc611f951188e5f1fc1eeed",
+  "client_order_id": "mf1:73l4wxdmtof4crcswfjpvgkngg2oyuikdamivazs",
+  "commitment": "9e01c2db103030db84d4956c72b3ee683121cdc5047cf72a9383e5359432f0e9",
+  "event_seq": 6653930,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_bhza22qcv27xsomlo36kynn6gm",
+  "seq": 1,
+  "server_time": "2026-12-29T15:18:17.598020Z",
+  "signature": "oJ5keEBCmA5Go9eXM8JzhSWM+/skm7jGfkUQ5T2OXQPB6qvo2OXLNkYTuezExCrKBLY1M+aFSUcfcJuj4PMqBQ==",
+  "version": 1
+ }
+}
